@@ -3,5 +3,3 @@ data-old-*
 .env
 app-src/
 __pycache__/
-*.md
-!README.md
